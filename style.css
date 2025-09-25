@@ -1,0 +1,63 @@
+body {
+    color: red;
+    background: black;
+    margin: 0px;
+    font-family: "Playfair Display", serif;
+}
+
+header {
+    border-bottom: solid 2px rgb(17, 82, 212);
+    padding: 20px;
+    font-size: 32px;
+    color: rgb(7, 78, 170);
+}
+
+section {
+    background: rgb(6, 68, 202);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-texto {
+    margin-right: 5%;
+}
+
+header {
+font-size: 80px;
+}
+
+h1 {
+    font-size: 40xp;
+}
+
+p {
+    font-size: 40xp;
+}
+
+img {
+    height : 200xp;
+}
+
+.categoria-videos{
+    display:flex;
+    overflow-x:auto;
+    gap:10px;
+}
+.categoria{
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.categoria-videos img{
+    opacity:0,5;
+    height:200px;
+}
+.categoria-videos img:hover{
+    opacity: 1.0;
+    border:1px solid rgb(124, 155, 218)
+}
+.categoria h2 {
+    color:rgb(12, 82, 223)
+
+}
